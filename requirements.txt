@@ -1,0 +1,2 @@
+# Week 1: Zero external packages required (uses Python standard library only).
+# We will add lightweight cloud-API packages in Week 2 (no local LLM downloads).
