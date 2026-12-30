@@ -1,2 +1,5 @@
-# Week 1: Zero external packages required (uses Python standard library only).
-# We will add lightweight cloud-API packages in Week 2 (no local LLM downloads).
+# Week 2: Lightweight cloud-API packages (zero local LLM downloads)
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
